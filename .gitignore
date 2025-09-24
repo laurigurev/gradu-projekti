@@ -1,0 +1,8 @@
+*.zip
+Imagenet32/
+ILSVRC/
+__pycache__/
+extract.txt
+tmp/
+models/
+runs/
